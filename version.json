@@ -1,6 +1,6 @@
 {
-  "version": "1.1.30",
-  "notes": "GÃ¼nlÃ¼k tamamlanan ve teslim edilen teknik servis cirosunun kasa mevcuduna ve gÃ¼n sonu defterine entegrasyonu saÄŸlandÄ±.",
-  "releaseDate": "2026-09-08",
-  "downloadUrl": "https://github.com/technosef/ikizsoft-telefon-stok-updates/releases/download/v1.1.30/IkizSoft_TelefonStokTakip_v1.1.30_Gorsel_Kurulum.exe"
+  "version": "1.1.37",
+  "notes": "2. el telefon alım-satım ekranında normalde yalnızca stoktakilerin listelenmesi, üst filtre butonlarıyla (🟢 Stoktakiler, 🔴 Stok Bitenler, 📋 Tümü) stoğu biten/satılan cihazların ayrı görüntülenebilmesi, stok durumu kolonu ve barkodlu hızlı satış (POS) ekranında stoku sıfır olan ürünlerin vitrinde gizlenmesi sağlandı.",
+  "releaseDate": "2026-09-16",
+  "downloadUrl": "https://github.com/technosef/ikizsoft-telefon-stok-updates/releases/download/v1.1.37/IkizSoft_TelefonStokTakip_v1.1.37_Gorsel_Kurulum.exe"
 }
