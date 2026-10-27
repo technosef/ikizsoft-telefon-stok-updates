@@ -1,6 +1,6 @@
 {
-  "version": "1.1.37",
-  "notes": "2. el telefon alım-satım ekranında normalde yalnızca stoktakilerin listelenmesi, üst filtre butonlarıyla (🟢 Stoktakiler, 🔴 Stok Bitenler, 📋 Tümü) stoğu biten/satılan cihazların ayrı görüntülenebilmesi, stok durumu kolonu ve barkodlu hızlı satış (POS) ekranında stoku sıfır olan ürünlerin vitrinde gizlenmesi sağlandı.",
-  "releaseDate": "2026-09-16",
-  "downloadUrl": "https://github.com/technosef/ikizsoft-telefon-stok-updates/releases/download/v1.1.37/IkizSoft_TelefonStokTakip_v1.1.37_Gorsel_Kurulum.exe"
+  "version": "1.1.44",
+  "notes": "Daha önce satılmış olan 2. el cihazların (stoku 0 olanların) müşteriden tekrar geri alınabilmesi sağlandı. Geçmiş satış ve alış fişi/sözleşme kayıtları korunurken, mükerrer kontrolü yalnızca halihazırda stokta bulunan cihazları denetleyecek şekilde güncellendi. 2. el alım ekranına geçmiş cihaz bilgilerini otomatik tamamlama desteği eklendi.",
+  "releaseDate": "2026-10-27",
+  "downloadUrl": "https://github.com/technosef/ikizsoft-telefon-stok-updates/releases/download/v1.1.44/IkizSoft_TelefonStokTakip_v1.1.44_Gorsel_Kurulum.exe"
 }
