@@ -1,6 +1,6 @@
 {
-  "version": "1.1.44",
-  "notes": "Daha önce satılmış olan 2. el cihazların (stoku 0 olanların) müşteriden tekrar geri alınabilmesi sağlandı. Geçmiş satış ve alış fişi/sözleşme kayıtları korunurken, mükerrer kontrolü yalnızca halihazırda stokta bulunan cihazları denetleyecek şekilde güncellendi. 2. el alım ekranına geçmiş cihaz bilgilerini otomatik tamamlama desteği eklendi.",
-  "releaseDate": "2026-10-27",
-  "downloadUrl": "https://github.com/technosef/ikizsoft-telefon-stok-updates/releases/download/v1.1.44/IkizSoft_TelefonStokTakip_v1.1.44_Gorsel_Kurulum.exe"
+  "version": "1.1.45",
+  "notes": "Veresiye veya parçalı veresiye yapılan satışlarda veresiye tutarının günlük satış kârından düşmesi hatası giderildi. Satış kârı artık toplam satış tutarı ile maliyet farkı üzerinden doğru hesaplanmakta ve kalem kalem satışlar tablosuyla birebir eşleşmektedir.",
+  "releaseDate": "2026-12-10",
+  "downloadUrl": "https://github.com/technosef/ikizsoft-telefon-stok-updates/releases/download/v1.1.45/IkizSoft_TelefonStokTakip_v1.1.45_Gorsel_Kurulum.exe"
 }
